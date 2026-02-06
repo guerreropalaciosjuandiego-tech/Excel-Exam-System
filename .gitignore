@@ -1,0 +1,24 @@
+# Configuration files with credentials
+config.php
+.env
+.env.local
+
+# Uploads and dynamic data
+uploads/
+data/
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# PHP/Apache
+*.log
+.htaccess
+
+# Composer
+vendor/
+composer.lock
